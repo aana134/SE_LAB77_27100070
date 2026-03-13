@@ -69,13 +69,6 @@ public class MainActivity extends AppCompatActivity {
             }
         });
 
-        cityList.setOnItemClickListener((parent, view, position, id) -> {
-            String selectedCity = dataList.get(position);
-            Intent intent = new Intent(MainActivity.this, ShowActivity.class);
-            intent.putExtra("city_name", selectedCity);
-            startActivity(intent);
-        });
-
         final Button deleteButton = findViewById(R.id.button_clear);
         deleteButton.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) {
