@@ -41,7 +41,6 @@ public class MainActivity extends AppCompatActivity {
 
 
         cityList.setAdapter(cityAdapter);
-
         cityList.setOnItemClickListener((parent, view, position, id) -> {
 
             String cityName = cityAdapter.getItem(position);
